@@ -30386,7 +30386,28 @@
       "transliteration": "Prytrymay yazyka, zberezhy spokiy.",
       "category": "Wisdom",
       "generated_at": "2026-11-29T17:02:56.880932"
+    },
+    {
+      "english": "Please, go ahead. After you.",
+      "ukrainian": "Будь ласка, проходьте, після вас.",
+      "transliteration": "Budʹ laska, prohodʹte, pislya vas.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T22:45:00.156231"
+    },
+    {
+      "english": "It’s okay, take your time.",
+      "ukrainian": "Нічого, можна не поспішати.",
+      "transliteration": "Nichogo, mozhna ne pospišaty.",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T22:45:00.156243"
+    },
+    {
+      "english": "Do you need anything right now?",
+      "ukrainian": "Тобі щось потрібно зараз?",
+      "transliteration": "Tobi schosʹ potribno zaraz?",
+      "category": "Kindness",
+      "generated_at": "2026-11-29T22:45:00.156245"
     }
   ],
-  "last_updated": "2026-11-29T17:02:56.880934"
+  "last_updated": "2026-11-29T22:45:00.156246"
 }
