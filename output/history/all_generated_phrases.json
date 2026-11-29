@@ -30344,7 +30344,28 @@
       "transliteration": "Novi slova, ya zberihayu na potim.",
       "category": "Purpose",
       "generated_at": "2026-11-28T22:31:46.727678"
+    },
+    {
+      "english": "I’ll keep going, even if it’s messy.",
+      "ukrainian": "Я піду далі, навіть якщо вийде криво.",
+      "transliteration": "Ya pidu dali, navitʹ yakshcho viide kryvo.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T07:41:31.425558"
+    },
+    {
+      "english": "It’s okay to pause and reset.",
+      "ukrainian": "Нічого, якщо зроблю паузу й перезавантажуся.",
+      "transliteration": "Nichoho, yakshcho zroblю pauzui perezavantazhyusya.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T07:41:31.425572"
+    },
+    {
+      "english": "I can find the right word.",
+      "ukrainian": "Я можу підібрати потрібне слово.",
+      "transliteration": "Ya mozhу pidibraty potribne slovo.",
+      "category": "Confidence",
+      "generated_at": "2026-11-29T07:41:31.425574"
     }
   ],
-  "last_updated": "2026-11-28T22:31:46.727680"
+  "last_updated": "2026-11-29T07:41:31.425575"
 }
