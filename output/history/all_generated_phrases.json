@@ -30407,7 +30407,28 @@
       "transliteration": "Tobi schosʹ potribno zaraz?",
       "category": "Kindness",
       "generated_at": "2026-11-29T22:45:00.156245"
+    },
+    {
+      "english": "Stay close, and I’ll feel safe.",
+      "ukrainian": "Тримайся ближче, і я почуватимусь безпечно.",
+      "transliteration": "Trymai’sia blyzhche, i ya pochuvaty-mus’ bezpechno.",
+      "category": "Love",
+      "generated_at": "2026-11-30T08:41:49.599276"
+    },
+    {
+      "english": "I fall for you, bit by bit.",
+      "ukrainian": "Я закохуюсь у тебе потроху.",
+      "transliteration": "Ya zakokhuyus’ u tebe potrokhu.",
+      "category": "Love",
+      "generated_at": "2026-11-30T08:41:49.599291"
+    },
+    {
+      "english": "Your hugs calm me down fast.",
+      "ukrainian": "Твої обійми швидко заспокоюють мене.",
+      "transliteration": "Tvoi obiymy shvydko zaspokoyuyut’ mene.",
+      "category": "Love",
+      "generated_at": "2026-11-30T08:41:49.599293"
     }
   ],
-  "last_updated": "2026-11-29T22:45:00.156246"
+  "last_updated": "2026-11-30T08:41:49.599295"
 }
