@@ -30512,7 +30512,28 @@
       "transliteration": "Ya trymaiusya za tse, shcho b ne stalosia.",
       "category": "Perseverance",
       "generated_at": "2026-12-02T05:59:57.092465"
+    },
+    {
+      "english": "I’m scared, but I’ll do it.",
+      "ukrainian": "Мені страшно, але я це зроблю.",
+      "transliteration": "Meni strashno, ale ya tse zroblju.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T13:58:36.667742"
+    },
+    {
+      "english": "Breathe, then make the call.",
+      "ukrainian": "Подихай, тоді подзвони.",
+      "transliteration": "Podysh, todі podzvony.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T13:58:36.667767"
+    },
+    {
+      "english": "Small step, brave heart, right now.",
+      "ukrainian": "Маленький крок, хоробре серце, зараз.",
+      "transliteration": "Malenkij krok, horoboe sertse, zaraz.",
+      "category": "Courage",
+      "generated_at": "2026-12-02T13:58:36.667769"
     }
   ],
-  "last_updated": "2026-12-02T05:59:57.092467"
+  "last_updated": "2026-12-02T13:58:36.667771"
 }
