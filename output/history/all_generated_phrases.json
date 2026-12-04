@@ -30575,7 +30575,28 @@
       "transliteration": "Ya roblyu kovtok chayu, plechi rozslablyayutsya.",
       "category": "Balance",
       "generated_at": "2026-12-03T10:27:59.618551"
+    },
+    {
+      "english": "Breathe in, then brace your body.",
+      "ukrainian": "Вдихни, тоді напруж своє тіло.",
+      "transliteration": "Vdyhny, togdi naprjaz svoje tilo.",
+      "category": "Strength",
+      "generated_at": "2026-12-04T01:14:13.573356"
+    },
+    {
+      "english": "Exhale, and keep your form steady.",
+      "ukrainian": "Видихни, і тримай форму рівно.",
+      "transliteration": "Vydyhkhy, i trymaj formu rivno.",
+      "category": "Strength",
+      "generated_at": "2026-12-04T01:14:13.573372"
+    },
+    {
+      "english": "Pull the rope, and stay focused.",
+      "ukrainian": "Тягни мотузку, і не відволікайся.",
+      "transliteration": "Tjahny motuzku, i ne vidvolikajsya.",
+      "category": "Strength",
+      "generated_at": "2026-12-04T01:14:13.573374"
     }
   ],
-  "last_updated": "2026-12-03T10:27:59.618553"
+  "last_updated": "2026-12-04T01:14:13.573376"
 }
