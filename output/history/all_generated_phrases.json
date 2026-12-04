@@ -30617,7 +30617,28 @@
       "transliteration": "S'ohodni trenuyu odnu korysnu frazu.",
       "category": "Purpose",
       "generated_at": "2026-12-04T17:13:21.120113"
+    },
+    {
+      "english": "Please, go first, no worries.",
+      "ukrainian": "Будь ласка, йдіть перші, без вагань.",
+      "transliteration": "Budʹ laska, jídʹtʹ pershi, bez vahhanʹ.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T23:21:18.603442"
+    },
+    {
+      "english": "I’ll help, just tell me how.",
+      "ukrainian": "Я допоможу, скажіть лише як.",
+      "transliteration": "Ya dopomozhu, skazhitʹ lishe yak.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T23:21:18.603459"
+    },
+    {
+      "english": "You’re doing great, keep going.",
+      "ukrainian": "Ти справляєшся, не зупиняйся.",
+      "transliteration": "Ty spravlyayeshsya, ne zupynyay*sya.",
+      "category": "Kindness",
+      "generated_at": "2026-12-04T23:21:18.603462"
     }
   ],
-  "last_updated": "2026-12-04T17:13:21.120115"
+  "last_updated": "2026-12-04T23:21:18.603464"
 }
