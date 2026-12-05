@@ -30680,7 +30680,28 @@
       "transliteration": "Navit' dribni peremohy tishat' mene.",
       "category": "Happiness",
       "generated_at": "2026-12-05T17:22:40.163738"
+    },
+    {
+      "english": "Take a slow breath, right now.",
+      "ukrainian": "Зроби повільний вдих, прямо зараз.",
+      "transliteration": "Zrobi povilnyi vdih, priamo zaraz.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-05T22:45:19.270851"
+    },
+    {
+      "english": "Relax your belly, let it soften.",
+      "ukrainian": "Розслаб живіт, хай він м’якішає.",
+      "transliteration": "Rozslab zhyvit, khai vin m’iakishaiе.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-05T22:45:19.270873"
+    },
+    {
+      "english": "Feel your jaw loosen, just a bit.",
+      "ukrainian": "Почни відпускати щелепу, трохи.",
+      "transliteration": "Pochny vidpuskati shchelepу, trokhy.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-05T22:45:19.270874"
     }
   ],
-  "last_updated": "2026-12-05T17:22:40.163740"
+  "last_updated": "2026-12-05T22:45:19.270876"
 }
