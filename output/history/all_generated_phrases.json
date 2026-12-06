@@ -30701,7 +30701,28 @@
       "transliteration": "Pochny vidpuskati shchelepу, trokhy.",
       "category": "Mindfulness",
       "generated_at": "2026-12-05T22:45:19.270874"
+    },
+    {
+      "english": "You make me smile, even on bad days.",
+      "ukrainian": "Ти змушуєш мене усміхатися, навіть у погані дні.",
+      "transliteration": "Ty zmuschuyesh mene usmikhatisya, navit u pohani dni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T07:48:27.152655"
+    },
+    {
+      "english": "Thanks for listening, when I’m overwhelmed.",
+      "ukrainian": "Дякую, що вислухав(ла), коли мені важко.",
+      "transliteration": "Dyakuyu, shcho vyslukhav(la), koly meni vazhko.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T07:48:27.152668"
+    },
+    {
+      "english": "Call me, I’ll be there right away.",
+      "ukrainian": "Подзвони, я буду тут одразу.",
+      "transliteration": "Podozvony, ya bdu tut odrazu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-06T07:48:27.152669"
     }
   ],
-  "last_updated": "2026-12-05T22:45:19.270876"
+  "last_updated": "2026-12-06T07:48:27.152671"
 }
