@@ -30974,7 +30974,28 @@
       "transliteration": "Mozhu stipknutysya, ta vypravlyu.",
       "category": "Confidence",
       "generated_at": "2026-12-10T14:37:33.477178"
+    },
+    {
+      "english": "Take one slow breath, right here.",
+      "ukrainian": "Вдихни повільно, прямо зараз.",
+      "transliteration": "Vdakhny povilʹno, priamo zaraz",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:46:11.253370"
+    },
+    {
+      "english": "Exhale, and let your shoulders go.",
+      "ukrainian": "Видихни, і відпусти плечі.",
+      "transliteration": "Vydykhny, i vidpushchy plechi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:46:11.253385"
+    },
+    {
+      "english": "Let your mind settle for a moment.",
+      "ukrainian": "Нехай голова трохи заспокоїться.",
+      "transliteration": "Nekhaй holova trochy zaspokoyitsya",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-11T01:46:11.253386"
     }
   ],
-  "last_updated": "2026-12-10T14:37:33.477180"
+  "last_updated": "2026-12-11T01:46:11.253388"
 }
