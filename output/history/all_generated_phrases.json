@@ -31205,7 +31205,28 @@
       "transliteration": "Davay pohovorymo, ya sumuyu.",
       "category": "Friendship",
       "generated_at": "2026-12-14T06:32:04.558172"
+    },
+    {
+      "english": "Calm down, it’ll sort itself out.",
+      "ukrainian": "Успокойся, все налагодиться.",
+      "transliteration": "Uspokoyisya, vsе наладитʹsya.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T14:30:02.014422"
+    },
+    {
+      "english": "No rush, we’ve got time.",
+      "ukrainian": "Не поспішаймо, у нас є час.",
+      "transliteration": "Ne pospišaymo, u nas ye chas.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T14:30:02.014439"
+    },
+    {
+      "english": "Give it a minute, please.",
+      "ukrainian": "Дай хвилинку, будь ласка.",
+      "transliteration": "Dai hvylynku, budʹ laska.",
+      "category": "Patience",
+      "generated_at": "2026-12-14T14:30:02.014442"
     }
   ],
-  "last_updated": "2026-12-14T06:32:04.558174"
+  "last_updated": "2026-12-14T14:30:02.014445"
 }
