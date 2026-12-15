@@ -31247,7 +31247,28 @@
       "transliteration": "Sohodnii tak vystachyt', bez zayvogo",
       "category": "Wisdom",
       "generated_at": "2026-12-15T05:26:32.053417"
+    },
+    {
+      "english": "You’re welcome, take your time.",
+      "ukrainian": "Будь ласка, не поспішай.",
+      "transliteration": "Budʹ laska, ne pospišaj.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T12:48:34.373649"
+    },
+    {
+      "english": "Here you go, I hope it helps.",
+      "ukrainian": "На, тримай, хай допоможе.",
+      "transliteration": "Na, trymaj, haj dopomože.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T12:48:34.373665"
+    },
+    {
+      "english": "I’m listening, go ahead and talk.",
+      "ukrainian": "Я слухаю, кажи, будь ласка.",
+      "transliteration": "Ya slukaju, kaže, budʹ laska.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T12:48:34.373668"
     }
   ],
-  "last_updated": "2026-12-15T05:26:32.053419"
+  "last_updated": "2026-12-15T12:48:34.373670"
 }
