@@ -31268,7 +31268,28 @@
       "transliteration": "Ya slukaju, kaže, budʹ laska.",
       "category": "Kindness",
       "generated_at": "2026-12-15T12:48:34.373668"
+    },
+    {
+      "english": "I rinse my hands, relax.",
+      "ukrainian": "Я споліскую руки, розслабляюсь.",
+      "transliteration": "Ya spoliskayu ruki, rozslablyayusʹ.",
+      "category": "Balance",
+      "generated_at": "2026-12-15T19:40:23.010056"
+    },
+    {
+      "english": "I put my phone aside, breathe.",
+      "ukrainian": "Я відкладаю телефон, вдихаю.",
+      "transliteration": "Ya vidkladayu telefon, vdihayu.",
+      "category": "Balance",
+      "generated_at": "2026-12-15T19:40:23.010068"
+    },
+    {
+      "english": "I take a sip, slow down.",
+      "ukrainian": "Я роблю ковток, сповільнююсь.",
+      "transliteration": "Ya roblyu kovo tok, spolovilʹniayusʹ.",
+      "category": "Balance",
+      "generated_at": "2026-12-15T19:40:23.010070"
     }
   ],
-  "last_updated": "2026-12-15T12:48:34.373670"
+  "last_updated": "2026-12-15T19:40:23.010073"
 }
