@@ -31352,7 +31352,28 @@
       "transliteration": "Ya proshchayu, i ydu dali.",
       "category": "Forgiveness",
       "generated_at": "2026-12-16T11:49:37.148853"
+    },
+    {
+      "english": "I’m thankful for your call today.",
+      "ukrainian": "Я вдячний(а) за твій дзвінок сьогодні.",
+      "transliteration": "Ya vdyachnyy(a) za tviy dzvinok sohodni.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:03:00.508021"
+    },
+    {
+      "english": "Thank you for listening, it matters.",
+      "ukrainian": "Дякую, що вислухав(ла), це важливо.",
+      "transliteration": "Dyakuyu, shcho vysluhav(la), tse vazhlyvo.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:03:00.508039"
+    },
+    {
+      "english": "I feel better, thanks to you.",
+      "ukrainian": "Мені легше, дякую тобі.",
+      "transliteration": "Meni lehshe, dyakuyu tobi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-16T19:03:00.508041"
     }
   ],
-  "last_updated": "2026-12-16T11:49:37.148854"
+  "last_updated": "2026-12-16T19:03:00.508044"
 }
