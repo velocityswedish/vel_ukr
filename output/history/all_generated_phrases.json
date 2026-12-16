@@ -31289,7 +31289,28 @@
       "transliteration": "Ya roblyu kovo tok, spolovilʹniayusʹ.",
       "category": "Balance",
       "generated_at": "2026-12-15T19:40:23.010070"
+    },
+    {
+      "english": "Even if I’m late, I try.",
+      "ukrainian": "Навіть якщо я запізнився, пробую.",
+      "transliteration": "Navitʹ yakshcho ya zapiznyvsya, probuyu.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T03:50:46.875772"
+    },
+    {
+      "english": "I’ll come back, no big deal.",
+      "ukrainian": "Я повернуся, нічого страшного.",
+      "transliteration": "Ya povernusya, nichogo strashnogo.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T03:50:46.875787"
+    },
+    {
+      "english": "I’m stuck, but I don’t stop.",
+      "ukrainian": "Я застряг, але не здаюся.",
+      "transliteration": "Ya zastrig, ale ne zdayusya.",
+      "category": "Perseverance",
+      "generated_at": "2026-12-16T03:50:46.875789"
     }
   ],
-  "last_updated": "2026-12-15T19:40:23.010073"
+  "last_updated": "2026-12-16T03:50:46.875790"
 }
