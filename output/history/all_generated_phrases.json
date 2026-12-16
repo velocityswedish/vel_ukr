@@ -31331,7 +31331,28 @@
       "transliteration": "Chysta kruzhka, i nastroy krashchyy.",
       "category": "Happiness",
       "generated_at": "2026-12-16T07:44:52.012684"
+    },
+    {
+      "english": "I’m letting it go, for real.",
+      "ukrainian": "Я по-справжньому відпускаю це.",
+      "transliteration": "Ya po-spravzhnomu vidpuskayu tse.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T11:49:37.148836"
+    },
+    {
+      "english": "Okay, я не тягну це далі.",
+      "ukrainian": "Добре, я вже не тягну це далі.",
+      "transliteration": "Dobre, ya vzhe ne tyagnu tse dali.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T11:49:37.148851"
+    },
+    {
+      "english": "I forgive, and I move on.",
+      "ukrainian": "Я прощаю, і йду далі.",
+      "transliteration": "Ya proshchayu, i ydu dali.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T11:49:37.148853"
     }
   ],
-  "last_updated": "2026-12-16T07:44:52.012686"
+  "last_updated": "2026-12-16T11:49:37.148854"
 }
