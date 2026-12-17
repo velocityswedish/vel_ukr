@@ -31436,7 +31436,28 @@
       "transliteration": "Pidtyany korpus, zroby nashche krok.",
       "category": "Strength",
       "generated_at": "2026-12-17T15:16:30.207109"
+    },
+    {
+      "english": "Good job, I'm proud of you.",
+      "ukrainian": "Молодець, мені за тебе радісно.",
+      "transliteration": "Molodets, meni za tebe radisno.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T20:39:18.391849"
+    },
+    {
+      "english": "You can go first, no problem.",
+      "ukrainian": "Проходь першим, все нормально.",
+      "transliteration": "Prohodʹ peršym, vsʹ normalʹno.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T20:39:18.391862"
+    },
+    {
+      "english": "Thanks for waiting, you're very kind.",
+      "ukrainian": "Дякую, що зачекали, ти дуже добра.",
+      "transliteration": "Dyakuyu, shcho zachekaly, ty duzhe dobra.",
+      "category": "Kindness",
+      "generated_at": "2026-12-17T20:39:18.391863"
     }
   ],
-  "last_updated": "2026-12-17T15:16:30.207111"
+  "last_updated": "2026-12-17T20:39:18.391865"
 }
