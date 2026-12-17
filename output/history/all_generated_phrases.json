@@ -31415,7 +31415,28 @@
       "transliteration": "Trochy bazikayu ukrayinskoyu na pochatku",
       "category": "Purpose",
       "generated_at": "2026-12-17T06:07:03.370883"
+    },
+    {
+      "english": "Breathe out, then reset your stance.",
+      "ukrainian": "Видихни, і зберися в позі.",
+      "transliteration": "Vydykhny, i zbyerisya v pozi.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T15:16:30.207091"
+    },
+    {
+      "english": "Shoulders down, walk like you mean it.",
+      "ukrainian": "Плечі вниз, і ходи впевнено.",
+      "transliteration": "Plechi vniz, i hody vpevneno.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T15:16:30.207106"
+    },
+    {
+      "english": "Tighten your core, take the next step.",
+      "ukrainian": "Підтяни корпус, зроби наступний крок.",
+      "transliteration": "Pidtyany korpus, zroby nashche krok.",
+      "category": "Strength",
+      "generated_at": "2026-12-17T15:16:30.207109"
     }
   ],
-  "last_updated": "2026-12-17T06:07:03.370885"
+  "last_updated": "2026-12-17T15:16:30.207111"
 }
