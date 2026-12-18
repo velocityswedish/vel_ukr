@@ -31478,7 +31478,28 @@
       "transliteration": "Ya ne idealnyy, ale rukhayusya vpered.",
       "category": "Confidence",
       "generated_at": "2026-12-18T05:37:05.843990"
+    },
+    {
+      "english": "Take your time, it’ll be fine.",
+      "ukrainian": "Не поспішай, усе буде гаразд.",
+      "transliteration": "Ne pospi-shay, use bude harazd.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T15:10:55.418084"
+    },
+    {
+      "english": "Let things settle before you decide.",
+      "ukrainian": "Дай всьому осісти, тоді вирішуй.",
+      "transliteration": "Day vsomu osisty, togda vyrishuy.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T15:10:55.418099"
+    },
+    {
+      "english": "Calm down, there’s still time.",
+      "ukrainian": "Заспокойся, час ще є.",
+      "transliteration": "Zaspokoyisya, chas shche ye.",
+      "category": "Patience",
+      "generated_at": "2026-12-18T15:10:55.418101"
     }
   ],
-  "last_updated": "2026-12-18T05:37:05.843993"
+  "last_updated": "2026-12-18T15:10:55.418103"
 }
