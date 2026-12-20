@@ -31625,7 +31625,28 @@
       "transliteration": "Yak zastriah, poprosi dopomohu.",
       "category": "Growth",
       "generated_at": "2026-12-20T14:43:03.009545"
+    },
+    {
+      "english": "Speak up, but don’t rush it.",
+      "ukrainian": "Говори, але без поспіху.",
+      "transliteration": "Hovory, ale bez pospihu",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T20:10:19.026461"
+    },
+    {
+      "english": "Listen first, then decide what to say.",
+      "ukrainian": "Спершу слухай, а тоді вирішуй.",
+      "transliteration": "Spershu slukhai, a todі vyrishuy",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T20:10:19.026473"
+    },
+    {
+      "english": "Do small things, and it adds up.",
+      "ukrainian": "Роби дрібниці, і все складе.",
+      "transliteration": "Roby dribnytsi, i vse sklade",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T20:10:19.026475"
     }
   ],
-  "last_updated": "2026-12-20T14:43:03.009547"
+  "last_updated": "2026-12-20T20:10:19.026476"
 }
