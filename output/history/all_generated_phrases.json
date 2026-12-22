@@ -31751,7 +31751,28 @@
       "transliteration": "Krok nazad, rozslab plechi.",
       "category": "Balance",
       "generated_at": "2026-12-22T16:00:37.499546"
+    },
+    {
+      "english": "Send me memes, I’ll smile right away.",
+      "ukrainian": "Кинь мені меми, я одразу усміхнуся.",
+      "transliteration": "Kynʹ meni memy, ya odrazu usmikhnuся.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T21:34:07.562108"
+    },
+    {
+      "english": "I’m here, call me anytime.",
+      "ukrainian": "Я поруч, телефонуй у будь-який час.",
+      "transliteration": "Ya poruch, telefoniuy u budʹ-yakyy chas.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T21:34:07.562120"
+    },
+    {
+      "english": "Thanks for cheering me up today.",
+      "ukrainian": "Дякую, що підбадьорив(ла) мене сьогодні.",
+      "transliteration": "Dyakuyu, shcho pidbadʹoryv(la) mene sʹohodni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-22T21:34:07.562122"
     }
   ],
-  "last_updated": "2026-12-22T16:00:37.499548"
+  "last_updated": "2026-12-22T21:34:07.562127"
 }
