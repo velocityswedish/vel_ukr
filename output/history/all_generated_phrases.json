@@ -31856,7 +31856,28 @@
       "transliteration": "Yaksʹ na diya vse odno znakhoditʹ shlyakh.",
       "category": "Hope",
       "generated_at": "2026-12-24T06:22:43.241873"
+    },
+    {
+      "english": "Thanks for your time today, really.",
+      "ukrainian": "Дякую тобі за час сьогодні, справді.",
+      "transliteration": "Dyakuyu tobi za chas sogodni, spravdi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:48:41.730870"
+    },
+    {
+      "english": "I’m grateful for your gentle words.",
+      "ukrainian": "Дякую за твої лагідні слова.",
+      "transliteration": "Dyakuyu za tvoi lagridni slova.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:48:41.730885"
+    },
+    {
+      "english": "Your help today made things easier.",
+      "ukrainian": "Твоя допомога сьогодні дуже виручила.",
+      "transliteration": "Tvoya dopomoha sogodni duzhe viruchyla.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-24T15:48:41.730887"
     }
   ],
-  "last_updated": "2026-12-24T06:22:43.241875"
+  "last_updated": "2026-12-24T15:48:41.730888"
 }
