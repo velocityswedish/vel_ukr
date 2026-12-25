@@ -31898,7 +31898,28 @@
       "transliteration": "U tebe vyjde, shche odyn pidkhid.",
       "category": "Strength",
       "generated_at": "2026-12-24T21:21:58.201501"
+    },
+    {
+      "english": "Speak up, Ukrainian won’t bite.",
+      "ukrainian": "Говори сміливіше, українська не вкусить.",
+      "transliteration": "Hovory smilyvishe, ukrayinska ne ukusytʹ",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T06:25:38.682637"
+    },
+    {
+      "english": "Say it wrong, then say it better.",
+      "ukrainian": "Скажи неправильно, а потім краще.",
+      "transliteration": "Skazhy nepravylnʹo, a potim krashche",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T06:25:38.682654"
+    },
+    {
+      "english": "Take a breath, start with one word.",
+      "ukrainian": "Вдихни, почни з одного слова.",
+      "transliteration": "Vd(iy)khy, pochни z odnoho slova",
+      "category": "Motivation",
+      "generated_at": "2026-12-25T06:25:38.682656"
     }
   ],
-  "last_updated": "2026-12-24T21:21:58.201503"
+  "last_updated": "2026-12-25T06:25:38.682658"
 }
