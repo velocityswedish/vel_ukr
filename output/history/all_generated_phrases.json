@@ -31940,7 +31940,28 @@
       "transliteration": "Ya dozvolyayu sobi vidpochyty, bez provyny.",
       "category": "Positive Life",
       "generated_at": "2026-12-25T15:53:22.811758"
+    },
+    {
+      "english": "Добре, я почекаю на тебе.",
+      "ukrainian": "Добре, я почекаю на тебе.",
+      "transliteration": "Dobre, ya pochyzhaiu na tebe.",
+      "category": "Kindness",
+      "generated_at": "2026-12-25T21:23:15.848770"
+    },
+    {
+      "english": "Візьми, будь ласка, це замість мене.",
+      "ukrainian": "Візьми, будь ласка, це замість мене.",
+      "transliteration": "Vyzmy, budʹ laska, tse zamist mene.",
+      "category": "Kindness",
+      "generated_at": "2026-12-25T21:23:15.848785"
+    },
+    {
+      "english": "Спробуй ще раз, ти зможеш.",
+      "ukrainian": "Спробуй ще раз, ти зможеш.",
+      "transliteration": "Sprobuй eshche raz, ty zmozhesh.",
+      "category": "Kindness",
+      "generated_at": "2026-12-25T21:23:15.848786"
     }
   ],
-  "last_updated": "2026-12-25T15:53:22.811760"
+  "last_updated": "2026-12-25T21:23:15.848788"
 }
