@@ -31961,7 +31961,28 @@
       "transliteration": "Sprobuй eshche raz, ty zmozhesh.",
       "category": "Kindness",
       "generated_at": "2026-12-25T21:23:15.848786"
+    },
+    {
+      "english": "I repeat it, nice and slow.",
+      "ukrainian": "Я повторюю це, повільно й лагідно.",
+      "transliteration": "Ya povtoryuyu tse, povilnoi lahidno.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T06:12:23.890794"
+    },
+    {
+      "english": "I learn one word and use it.",
+      "ukrainian": "Я вчу одне слово, і одразу кажу.",
+      "transliteration": "Ya vchu odne slovo, i odrazu kazhu.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T06:12:23.890807"
+    },
+    {
+      "english": "Before I go, I say hello.",
+      "ukrainian": "Перед виходом я вітаюся.",
+      "transliteration": "Pered vykhodom ya vitayusya.",
+      "category": "Purpose",
+      "generated_at": "2026-12-26T06:12:23.890809"
     }
   ],
-  "last_updated": "2026-12-25T21:23:15.848788"
+  "last_updated": "2026-12-26T06:12:23.890811"
 }
