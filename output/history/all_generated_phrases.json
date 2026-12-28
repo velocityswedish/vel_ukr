@@ -32087,7 +32087,28 @@
       "transliteration": "S'ogodni legkshe, niby vse skladayetsya",
       "category": "Happiness",
       "generated_at": "2026-12-27T20:45:56.004041"
+    },
+    {
+      "english": "I’ll wait, no problem.",
+      "ukrainian": "Я зачекаю, без проблем.",
+      "transliteration": "Ya zachekay, bez problem.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T06:55:53.558353"
+    },
+    {
+      "english": "Let’s slow down, please.",
+      "ukrainian": "Давайте трішки сповільнимося, будь ласка.",
+      "transliteration": "Dalayte trishky spovilnyomosya, budʹ laska.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T06:55:53.558367"
+    },
+    {
+      "english": "Okay, take your time.",
+      "ukrainian": "Добре, не поспішай.",
+      "transliteration": "Dobre, ne pospišaj.",
+      "category": "Patience",
+      "generated_at": "2026-12-28T06:55:53.558369"
     }
   ],
-  "last_updated": "2026-12-27T20:45:56.004042"
+  "last_updated": "2026-12-28T06:55:53.558371"
 }
