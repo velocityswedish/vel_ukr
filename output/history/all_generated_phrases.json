@@ -32129,7 +32129,28 @@
       "transliteration": "Trenyuyу odne zapytannia, potim movchu.",
       "category": "Growth",
       "generated_at": "2026-12-28T19:17:31.555520"
+    },
+    {
+      "english": "I’ve got this, little by little.",
+      "ukrainian": "Я впораюсь, потроху.",
+      "transliteration": "Ya vporayus potroху",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T00:40:42.075918"
+    },
+    {
+      "english": "It’s okay, I’ll try a different way.",
+      "ukrainian": "Нічого, спробую інакше.",
+      "transliteration": "Nichogo splozhuyu inakshe",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T00:40:42.075934"
+    },
+    {
+      "english": "I don’t have to be perfect.",
+      "ukrainian": "Мені не треба бути ідеальним.",
+      "transliteration": "Meni ne treba buti idealnym",
+      "category": "Confidence",
+      "generated_at": "2026-12-29T00:40:42.075936"
     }
   ],
-  "last_updated": "2026-12-28T19:17:31.555523"
+  "last_updated": "2026-12-29T00:40:42.075938"
 }
