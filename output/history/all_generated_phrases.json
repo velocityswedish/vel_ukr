@@ -32297,7 +32297,28 @@
       "transliteration": "Zroby odyn vdyh, i pochni znov",
       "category": "Balance",
       "generated_at": "2026-12-31T06:47:45.000322"
+    },
+    {
+      "english": "Unclench your hands, just for a moment.",
+      "ukrainian": "Розслаб руки, хоча б на мить.",
+      "transliteration": "Rozslab ruki, khocha b na mit'.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-31T16:36:57.122230"
+    },
+    {
+      "english": "Relax your forehead, let it soften.",
+      "ukrainian": "Зніми напругу з лоба, хай розслабиться.",
+      "transliteration": "Znymy naprugu z loba, khai rozslabytsya.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-31T16:36:57.122244"
+    },
+    {
+      "english": "Breathe out slowly, and loosen up.",
+      "ukrainian": "Повільно видихни, і відпустіть напругу.",
+      "transliteration": "Povil'no vydyhnI, i vidpustit' naprugu.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-31T16:36:57.122246"
     }
   ],
-  "last_updated": "2026-12-31T06:47:45.000324"
+  "last_updated": "2026-12-31T16:36:57.122247"
 }
