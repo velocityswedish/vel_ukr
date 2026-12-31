@@ -32318,7 +32318,28 @@
       "transliteration": "Povil'no vydyhnI, i vidpustit' naprugu.",
       "category": "Mindfulness",
       "generated_at": "2026-12-31T16:36:57.122246"
+    },
+    {
+      "english": "I’m not in a hurry, just wait.",
+      "ukrainian": "Я не поспішаю, просто почекай.",
+      "transliteration": "Ya ne pospyshayU, prosto chekay.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T21:56:48.698735"
+    },
+    {
+      "english": "Hold on a second, please.",
+      "ukrainian": "Пачекай одну секунду, будь ласка.",
+      "transliteration": "Pachekay odnu sekundU, bud' laska.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T21:56:48.698747"
+    },
+    {
+      "english": "Let me check quickly, then I’ll answer.",
+      "ukrainian": "Зараз швидко перевірю, і відповім.",
+      "transliteration": "Zaraz shvydko pereviryu, i vidpovim.",
+      "category": "Patience",
+      "generated_at": "2026-12-31T21:56:48.698749"
     }
   ],
-  "last_updated": "2026-12-31T16:36:57.122247"
+  "last_updated": "2026-12-31T21:56:48.698751"
 }
