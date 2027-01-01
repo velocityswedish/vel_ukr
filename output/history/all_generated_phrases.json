@@ -32360,7 +32360,28 @@
       "transliteration": "Dyakuyu, ty zrobyv miy den lehshem.",
       "category": "Gratitude",
       "generated_at": "2027-01-01T07:13:46.144586"
+    },
+    {
+      "english": "I hold on to hope, today.",
+      "ukrainian": "Я тримаюся за надію, сьогодні.",
+      "transliteration": "Ya trymayusya za nadiyu, s'ohodni.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T16:51:24.640400"
+    },
+    {
+      "english": "Hope steadies me when things shake.",
+      "ukrainian": "Надія мене вирівнює, коли все сиплеться.",
+      "transliteration": "Nadiya mene vyryvnyuye, koly vse syplytsya.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T16:51:24.640412"
+    },
+    {
+      "english": "I choose hope, even if I’m tired.",
+      "ukrainian": "Я вибираю надію, навіть якщо втомилась.",
+      "transliteration": "Ya vybyrayu nadiyu, navit yakshcho vtomylas'.",
+      "category": "Hope",
+      "generated_at": "2027-01-01T16:51:24.640413"
     }
   ],
-  "last_updated": "2027-01-01T07:13:46.144588"
+  "last_updated": "2027-01-01T16:51:24.640415"
 }
