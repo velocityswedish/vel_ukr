@@ -32381,7 +32381,28 @@
       "transliteration": "Ya vybyrayu nadiyu, navit yakshcho vtomylas'.",
       "category": "Hope",
       "generated_at": "2027-01-01T16:51:24.640413"
+    },
+    {
+      "english": "Today, I take one brave step.",
+      "ukrainian": "Сьогодні я роблю один сміливий крок.",
+      "transliteration": "S'ohodni ya roblyu odyn smilyvyy krok.",
+      "category": "Success",
+      "generated_at": "2027-01-01T22:21:00.665669"
+    },
+    {
+      "english": "I keep going, even if it’s messy.",
+      "ukrainian": "Я не зупиняюсь, навіть якщо виходить криво.",
+      "transliteration": "Ya ne zupynyayus', navit' yakshcho vykhodyt' kryvo.",
+      "category": "Success",
+      "generated_at": "2027-01-01T22:21:00.665684"
+    },
+    {
+      "english": "I focus on what I can do.",
+      "ukrainian": "Я зосереджуюсь на тому, що можу.",
+      "transliteration": "Ya soseredzhuyus' na tomu, shcho mozhу.",
+      "category": "Success",
+      "generated_at": "2027-01-01T22:21:00.665686"
     }
   ],
-  "last_updated": "2027-01-01T16:51:24.640415"
+  "last_updated": "2027-01-01T22:21:00.665688"
 }
