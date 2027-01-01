@@ -32339,7 +32339,28 @@
       "transliteration": "Zaraz shvydko pereviryu, i vidpovim.",
       "category": "Patience",
       "generated_at": "2026-12-31T21:56:48.698749"
+    },
+    {
+      "english": "Thanks for today, I really needed it.",
+      "ukrainian": "Дякую за сьогодні, мені це дуже треба було.",
+      "transliteration": "Dyakuyu za s'ohodni, meni tse duzhe potribno bulo.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:13:46.144571"
+    },
+    {
+      "english": "I’m grateful for your help, seriously.",
+      "ukrainian": "Дуже дякую за твою допомогу, чесно.",
+      "transliteration": "Duzhe dyakuyu za tvoyu dopomohu, chesno.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:13:46.144584"
+    },
+    {
+      "english": "Thank you, you made my day easier.",
+      "ukrainian": "Дякую, ти зробив мій день легшим.",
+      "transliteration": "Dyakuyu, ty zrobyv miy den lehshem.",
+      "category": "Gratitude",
+      "generated_at": "2027-01-01T07:13:46.144586"
     }
   ],
-  "last_updated": "2026-12-31T21:56:48.698751"
+  "last_updated": "2027-01-01T07:13:46.144588"
 }
