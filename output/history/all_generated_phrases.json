@@ -32402,7 +32402,28 @@
       "transliteration": "Ya soseredzhuyus' na tomu, shcho mozhу.",
       "category": "Success",
       "generated_at": "2027-01-01T22:21:00.665686"
+    },
+    {
+      "english": "Breathe in, relax your shoulders, go.",
+      "ukrainian": "Вдихни, розслаб плечі, вперед.",
+      "transliteration": "Vdýkhny, rozslab plechi, vpered",
+      "category": "Strength",
+      "generated_at": "2027-01-02T06:44:43.089201"
+    },
+    {
+      "english": "Push through, not past your limits.",
+      "ukrainian": "Тисни вперед, але не через межі.",
+      "transliteration": "Tyshchy vpered, ale ne cherez mezhi",
+      "category": "Strength",
+      "generated_at": "2027-01-02T06:44:43.089213"
+    },
+    {
+      "english": "Stay braced, move smooth, no rush.",
+      "ukrainian": "Тримай корпус, рухайся рівно, без спіху.",
+      "transliteration": "Trymay korpus, rukhaysya rivno, bez spikhu",
+      "category": "Strength",
+      "generated_at": "2027-01-02T06:44:43.089215"
     }
   ],
-  "last_updated": "2027-01-01T22:21:00.665688"
+  "last_updated": "2027-01-02T06:44:43.089217"
 }
